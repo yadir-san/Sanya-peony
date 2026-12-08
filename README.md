@@ -1,4 +1,4 @@
-# SANYA — 3D ASCII Peony Bouquet
+# SANYA 
 
 A self-contained, mobile-friendly HTML website. No build step or dependencies are required.
 
